@@ -1,32 +1,75 @@
-# React + TypeScript + Vite
+# Tienda Online
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación web de comercio electrónico en desarrollo, orientada a la comercialización de artículos variados. Proyecto personal desarrollado con tecnologías modernas para la construcción de interfaces web.
 
-Currently, two official plugins are available:
+El objetivo es implementar progresivamente una solución de venta en línea, incorporando funcionalidades de catálogo, gestión de productos, carrito de compras y generación de pedidos mediante WhatsApp.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías utilizadas
 
-## React Compiler
+| Tecnología | Aplicación |
+|---|---|
+| React | Desarrollo de interfaces y componentes reutilizables |
+| TypeScript | Tipado estático y organización del código |
+| Vite | Entorno de desarrollo y compilación |
+| CSS | Diseño y adaptación responsiva |
+| Lucide React | Iconografía |
+| LocalStorage | Persistencia local de información |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Funcionalidades implementadas
 
-## Expanding the Oxlint configuration
+- Catálogo dinámico de productos.
+- Búsqueda de productos.
+- Filtrado por categorías.
+- Visualización de precios y existencias.
+- Carrito de compras interactivo.
+- Incremento y reducción de cantidades.
+- Validación de existencias disponibles.
+- Persistencia local del carrito y catálogo.
+- Generación de pedidos mediante WhatsApp.
+- Módulo inicial de administración y registro de productos.
+- Interfaz adaptable a dispositivos móviles.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## Estructura del proyecto
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```text
+src/
+├── components/
+│   ├── Cart.tsx
+│   ├── Header.tsx
+│   └── ProductCard.tsx
+├── data/
+│   └── products.ts
+├── pages/
+│   ├── AdminProducts.tsx
+│   └── Catalog.tsx
+├── types/
+│   ├── cart.ts
+│   └── product.ts
+├── App.tsx
+└── main.tsx
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Arquitectura y desarrollo
+
+La aplicación utiliza una arquitectura basada en componentes funcionales de React, separación de responsabilidades, interfaces de TypeScript y gestión de estado mediante React Hooks.
+
+La persistencia actual se realiza mediante LocalStorage, permitiendo conservar información en el navegador sin utilizar todavía una base de datos externa.
+
+## Estado del proyecto
+
+**En desarrollo.**
+
+Esta versión corresponde a una etapa inicial del frontend. La administración de productos se encuentra en construcción y todavía no se han incorporado servicios de backend, autenticación de usuarios, base de datos centralizada ni procesamiento de pagos en línea.
+
+## Objetivos de desarrollo
+
+- Completar las operaciones CRUD para la administración de productos.
+- Mejorar la gestión de inventario.
+- Implementar una arquitectura backend.
+- Incorporar una base de datos centralizada.
+- Desarrollar mecanismos de autenticación y autorización.
+- Evaluar la integración de pasarelas de pago disponibles en Ecuador.
+
+---
+
+**Proyecto personal de desarrollo web.**
